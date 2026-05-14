@@ -1,0 +1,35 @@
+[
+  {
+    "id": "VIO_0001",
+    "cam_id": "CAM01",
+    "camera": "Floor 1 - Entry",
+    "type": "Phone Call",
+    "sop_breach": "Employee engaged in personal phone call during work hours. Violates SOP-HR-007: Mobile device usage policy.",
+    "timestamp": "2026-05-13 19:04:41",
+    "duration_sec": 8.6,
+    "confidence_pct": 100,
+    "screenshot": "C:\\Users\\RAKESH\\Desktop\\Ai_CCTV\\violations\\CAM01_Phone_Call_20260513_190441.jpg"
+  },
+  {
+    "id": "VIO_0002",
+    "cam_id": "CAM01",
+    "camera": "Floor 1 - Entry",
+    "type": "Phone Call",
+    "sop_breach": "Employee engaged in personal phone call during work hours. Violates SOP-HR-007: Mobile device usage policy.",
+    "timestamp": "2026-05-14 16:27:51",
+    "duration_sec": 8.2,
+    "confidence_pct": 100,
+    "screenshot": "C:\\Users\\RAKESH\\Desktop\\Ai_CCTV\\violations\\CAM01_Phone_Call_20260514_162751.jpg"
+  },
+  {
+    "id": "VIO_0003",
+    "cam_id": "CAM01",
+    "camera": "Floor 1 - Entry",
+    "type": "Phone Call",
+    "sop_breach": "Employee engaged in personal phone call during work hours. Violates SOP-HR-007: Mobile device usage policy.",
+    "timestamp": "2026-05-14 16:28:25",
+    "duration_sec": 8.3,
+    "confidence_pct": 100,
+    "screenshot": "C:\\Users\\RAKESH\\Desktop\\Ai_CCTV\\violations\\CAM01_Phone_Call_20260514_162825.jpg"
+  }
+]
